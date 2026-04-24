@@ -1,0 +1,15 @@
+
+/src/generated/prisma
+
+#node_modules
+node_modules/*
+!node_modules/.prisma/
+!node_modules/.prisma/**
+!node_modules/@prisma/
+!node_modules/@prisma/**
+
+#env
+.env
+
+# files
+llm-test.js
